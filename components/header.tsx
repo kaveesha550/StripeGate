@@ -40,7 +40,7 @@ export default function Header() {
     >
       <div className="container mx-auto px-4 flex items-center justify-between">
         <Link href="/" className="text-white text-2xl font-bold">
-          StripeGate
+          PayNeck
         </Link>
 
         {/* Desktop Navigation */}

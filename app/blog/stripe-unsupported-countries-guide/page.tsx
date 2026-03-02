@@ -5,7 +5,7 @@ import { Calendar, User, Clock, Check, AlertTriangle } from "lucide-react"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Complete Guide to Stripe in Unsupported Countries (2024) | StripeGate",
+  title: "Complete Guide to Stripe in Unsupported Countries (2024) | PayNeck",
   description:
     "Learn how businesses in non-supported countries can legally access Stripe's payment processing capabilities. Complete guide with step-by-step instructions.",
   keywords:
@@ -17,7 +17,7 @@ export default function StripeUnsupportedCountriesGuide() {
     "What Are Stripe Unsupported Countries?",
     "Why Stripe Isn't Available Everywhere",
     "Legal Ways to Access Stripe",
-    "The StripeGate Solution",
+    "The PayNeck Solution",
     "Step-by-Step Setup Process",
     "Costs and Fees Breakdown",
     "Common Mistakes to Avoid",
@@ -173,7 +173,7 @@ export default function StripeUnsupportedCountriesGuide() {
                 </div>
                 <div className="flex items-center gap-1">
                   <User className="h-4 w-4" />
-                  StripeGate Team
+                  PayNeck Team
                 </div>
                 <div className="flex items-center gap-1">
                   <Clock className="h-4 w-4" />8 min read
@@ -305,7 +305,7 @@ export default function StripeUnsupportedCountriesGuide() {
                   <div className="border border-gray-200 rounded-lg p-6">
                     <h3 className="text-xl font-bold mb-3">3. Professional Setup Service</h3>
                     <p className="text-gray-700 mb-3">
-                      Use a professional service like StripeGate that handles the entire setup process legally and
+                      Use a professional service like PayNeck that handles the entire setup process legally and
                       compliantly.
                     </p>
                     <div className="bg-blue-50 p-4 rounded">
@@ -316,9 +316,9 @@ export default function StripeUnsupportedCountriesGuide() {
               </section>
 
               <section id="section-4" className="mb-12">
-                <h2 className="text-3xl font-bold mb-6">The StripeGate Solution</h2>
+                <h2 className="text-3xl font-bold mb-6">The PayNeck Solution</h2>
                 <p className="text-gray-700 mb-6">
-                  StripeGate provides a complete, legal solution for businesses in unsupported countries to access
+                  PayNeck provides a complete, legal solution for businesses in unsupported countries to access
                   Stripe. Our service includes:
                 </p>
 

@@ -118,9 +118,9 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 pt-8 mt-8 text-center text-gray-400">
-          <p>© {new Date().getFullYear()} StripeGate. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} PayNeck. All rights reserved.</p>
           <p className="mt-2 text-sm">
-            Stripe is a trademark of Stripe, Inc. StripeGate is not affiliated with or endorsed by Stripe, Inc.
+            Stripe is a trademark of Stripe, Inc. PayNeck is not affiliated with or endorsed by Stripe, Inc.
           </p>
         </div>
       </div>

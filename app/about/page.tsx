@@ -5,11 +5,11 @@ import { Users, Globe, Shield, Award, Target, Heart } from "lucide-react"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "About StripeGate - Stripe Payment Solutions for Global Businesses",
+  title: "About PayNeck - Stripe Payment Solutions for Global Businesses",
   description:
-    "Learn about StripeGate's mission to help businesses in non-supported countries access Stripe payment processing. Our story, values, and commitment to global commerce.",
+    "Learn about PayNeck's mission to help businesses in non-supported countries access Stripe payment processing. Our story, values, and commitment to global commerce.",
   keywords:
-    "about stripegate, stripe payment solutions, global payments, international business, payment processing company",
+    "about payneck, stripe payment solutions, global payments, international business, payment processing company",
 }
 
 export default function AboutPage() {
@@ -72,7 +72,7 @@ export default function AboutPage() {
       <section className="pt-32 pb-16 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">About StripeGate</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">About PayNeck</h1>
             <p className="text-xl text-gray-700 mb-8">
               We're on a mission to democratize global payments by making Stripe accessible to businesses worldwide
             </p>
@@ -88,14 +88,14 @@ export default function AboutPage() {
                 <h2 className="text-3xl font-bold mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-700">
                   <p>
-                    StripeGate was founded in 2012 when our CEO, Sarah Johnson, experienced firsthand the frustration of
+                    PayNeck was founded in 2012 when our CEO, Sarah Johnson, experienced firsthand the frustration of
                     being unable to access Stripe while running a successful online business from a non-supported
                     country.
                   </p>
                   <p>
                     After spending months navigating complex regulations and compliance requirements, she successfully
                     set up a legal pathway to Stripe. Realizing that thousands of other entrepreneurs faced the same
-                    challenge, she decided to create StripeGate to help businesses worldwide.
+                    challenge, she decided to create PayNeck to help businesses worldwide.
                   </p>
                   <p>
                     Today, we've helped over 1,500 businesses across 150+ countries access Stripe's powerful payment

@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Terms of Service | StripeGate",
-  description: "Read StripeGate's terms of service for our Stripe account setup and payment processing services.",
+  title: "Terms of Service | PayNeck",
+  description: "Read PayNeck's terms of service for our Stripe account setup and payment processing services.",
   robots: "noindex, nofollow",
 }
 
@@ -19,7 +19,7 @@ export default function TermsPage() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold mb-4">1. Acceptance of Terms</h2>
                 <p className="text-gray-700 mb-4">
-                  By accessing and using StripeGate's services, you accept and agree to be bound by the terms and
+                  By accessing and using PayNeck's services, you accept and agree to be bound by the terms and
                   provision of this agreement. If you do not agree to abide by the above, please do not use this
                   service.
                 </p>
@@ -28,7 +28,7 @@ export default function TermsPage() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold mb-4">2. Service Description</h2>
                 <p className="text-gray-700 mb-4">
-                  StripeGate provides Stripe account setup services for businesses in non-supported countries. Our
+                  PayNeck provides Stripe account setup services for businesses in non-supported countries. Our
                   services include:
                 </p>
                 <ul className="list-disc pl-6 mb-4 text-gray-700">
@@ -44,7 +44,7 @@ export default function TermsPage() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold mb-4">3. Legal Compliance</h2>
                 <p className="text-gray-700 mb-4">
-                  All services provided by StripeGate are fully legal and compliant with US and international
+                  All services provided by PayNeck are fully legal and compliant with US and international
                   regulations. We operate under proper business licenses and maintain compliance with:
                 </p>
                 <ul className="list-disc pl-6 mb-4 text-gray-700">
@@ -86,7 +86,7 @@ export default function TermsPage() {
               <section className="mb-8">
                 <h2 className="text-2xl font-bold mb-4">7. Limitation of Liability</h2>
                 <p className="text-gray-700 mb-4">
-                  StripeGate's liability is limited to the amount paid for our services. We are not responsible for any
+                  PayNeck's liability is limited to the amount paid for our services. We are not responsible for any
                   actions taken by Stripe, banking institutions, or regulatory bodies after account setup.
                 </p>
               </section>
@@ -111,7 +111,7 @@ export default function TermsPage() {
                 <h2 className="text-2xl font-bold mb-4">10. Contact Information</h2>
                 <p className="text-gray-700 mb-4">For questions about these Terms of Service, please contact us at:</p>
                 <p className="text-gray-700">
-                  Email: legal@stripegate.com
+                  Email: legal@payneck.com
                   <br />
                   Address: 1234 Business Ave, Suite 100, New York, NY 10001, USA
                 </p>

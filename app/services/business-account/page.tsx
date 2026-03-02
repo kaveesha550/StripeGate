@@ -5,7 +5,7 @@ import { Check, Building, CreditCard, Globe, Shield, Star } from "lucide-react"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Business Stripe Account Setup - $119.99 | StripeGate",
+  title: "Business Stripe Account Setup - $119.99 | PayNeck",
   description:
     "Complete business Stripe account setup with legal USA company registration, EIN number, business bank accounts, and more. 5-day delivery with lifetime support.",
   keywords:

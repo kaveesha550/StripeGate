@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | StripeGate",
-  description: "StripeGate's privacy policy explaining how we collect, use, and protect your personal information.",
+  title: "Privacy Policy | PayNeck",
+  description: "PayNeck's privacy policy explaining how we collect, use, and protect your personal information.",
   robots: "noindex, nofollow",
 }
 
@@ -110,7 +110,7 @@ export default function PrivacyPage() {
                 <p className="text-gray-700 mb-4">
                   If you have questions about this Privacy Policy, please contact us at:
                 </p>
-                <p className="text-gray-700">Email: privacy@stripegate.com</p>
+                <p className="text-gray-700">Email: privacy@payneck.com</p>
               </section>
             </div>
           </div>

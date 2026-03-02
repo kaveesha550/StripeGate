@@ -42,7 +42,7 @@ export default function HeroSection() {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-600">
                 Stripe Account
               </span>{" "}
-              Setup with StripeGate
+              Setup with PayNeck
             </h1>
 
             <p className="text-lg md:text-xl text-gray-700 mb-8 max-w-xl mx-auto lg:mx-0">

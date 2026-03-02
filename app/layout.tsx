@@ -10,7 +10,7 @@ import Footer from "@/components/footer"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "StripeGate - Accept Payments Worldwide",
+  title: "PayNeck - Accept Payments Worldwide",
   description:
     "Unlock Stripe payments in non-supported countries. Process global payments legally and securely through our compliant payment gateway solution.",
   icons: {

@@ -112,7 +112,7 @@ export default function CryptoPaymentPage({ params }: CryptoPaymentPageProps) {
             <div className="w-6 h-6 bg-white rounded flex items-center justify-center">
               <span className="text-primary text-sm font-bold">S</span>
             </div>
-            <span className="text-white text-xl font-bold">StripeGate</span>
+            <span className="text-white text-xl font-bold">PayNeck</span>
           </div>
           <nav className="hidden md:flex items-center gap-8">
             <Link href="/" className="text-white hover:text-opacity-80">

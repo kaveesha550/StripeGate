@@ -56,7 +56,7 @@ export default function Testimonials() {
           <Testimonial
             name="Sarah Johnson"
             role="E-commerce Owner"
-            content="Setting up my Stripe account through StripeGate was incredibly easy. I was able to start accepting payments globally within days, which has significantly expanded my business reach."
+            content="Setting up my Stripe account through PayNeck was incredibly easy. I was able to start accepting payments globally within days, which has significantly expanded my business reach."
             rating={5}
             delay={0}
           />
@@ -64,7 +64,7 @@ export default function Testimonials() {
           <Testimonial
             name="Michael Chen"
             role="SaaS Founder"
-            content="As a tech startup in a non-supported country, payment processing was our biggest challenge. StripeGate's Stripe setup service solved it completely, allowing us to focus on growing our product."
+            content="As a tech startup in a non-supported country, payment processing was our biggest challenge. PayNeck's Stripe setup service solved it completely, allowing us to focus on growing our product."
             rating={5}
             delay={200}
           />

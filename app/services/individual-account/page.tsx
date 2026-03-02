@@ -5,7 +5,7 @@ import { Check, CreditCard, Shield, Clock, Users } from "lucide-react"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Individual Stripe Account Setup - $39.99 | StripeGate",
+  title: "Individual Stripe Account Setup - $39.99 | PayNeck",
   description:
     "Get your individual Stripe account set up in 3 days for just $39.99. Includes EIN number, Payoneer account, USA address & phone number. Perfect for freelancers and individual businesses.",
   keywords:

@@ -5,7 +5,7 @@ import { Calendar, User, ArrowRight } from "lucide-react"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Stripe Payment Processing Blog | StripeGate",
+  title: "Stripe Payment Processing Blog | PayNeck",
   description:
     "Expert insights on Stripe payment processing, international payments, business setup, and payment gateway solutions for non-supported countries.",
   keywords: "stripe blog, payment processing, international payments, stripe setup guide, payment gateway",
@@ -18,7 +18,7 @@ const blogPosts = [
     excerpt:
       "Learn how businesses in non-supported countries can legally access Stripe's payment processing capabilities through compliant setup methods.",
     date: "2024-01-15",
-    author: "StripeGate Team",
+    author: "PayNeck Team",
     category: "Guides",
     readTime: "8 min read",
     featured: true,
